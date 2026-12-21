@@ -270,3 +270,36 @@ html.senior main{zoom:1.15}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 html.lite .snake,html.lite .held,html.lite .eyes{animation:none}
 @media print{body *{visibility:hidden}#cmpText{visibility:visible;position:absolute;left:0;top:0;max-height:none}}
+
+/* ================= Family Mandate ================= */
+.fm-band{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:14px;padding:24px 28px;border-radius:28px;background:var(--green);color:#fff}
+.fm-band b{display:block;font-size:clamp(24px,3vw,32px);font-weight:800;letter-spacing:-.02em;line-height:1.05}.fm-band p{margin-top:6px;max-width:56ch;color:#dfeee8}
+.fm-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px;align-items:start}
+.fm-me{grid-row:span 2}
+.fm-ok{font-size:15px;font-weight:700;color:var(--ok)}
+.fm-lead{font-size:19px;max-width:60ch}
+.fm-pay{margin-top:10px}.fm-pay .row{margin-top:16px}
+.fm-row{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;width:100%;padding:12px 0;border-top:2px solid var(--rule);text-align:left}
+.fm-row b{font-weight:650}.fm-row small{color:var(--mute)}.fm-row:not(.static):hover b{text-decoration:underline}
+.fm-known{display:flex;flex-wrap:wrap;gap:8px}.fm-known .chip{background:var(--lift);gap:6px;padding-right:6px}
+.fm-x{width:30px;height:30px;border-radius:50%;color:var(--mute)}.fm-x:hover{background:var(--rule)}
+.fm-small{display:block;margin-top:22px;color:var(--mute)}
+.fm-rules{margin-top:24px;border-top:2px solid var(--rule);padding-top:14px}.fm-rules summary{cursor:pointer;font-weight:700;font-size:19px;min-height:44px;display:flex;align-items:center}
+.fm-paste textarea{margin:10px 0}
+.fm-focus,.fm-hold{max-width:760px}
+.fm-kicker{font-weight:700;color:var(--mute)}
+.fm-big{font-size:clamp(30px,5vw,48px);font-weight:800;letter-spacing:-.03em;line-height:1.02;margin:4px 0 12px}
+.fm-amt{font-size:28px;font-weight:700;max-width:260px}
+.fm-q{border:0;margin:18px 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.fm-q legend{font-weight:650;font-size:18px;margin-bottom:10px;max-width:60ch}.fm-q .chip{cursor:pointer}.fm-q input{width:20px;height:20px;accent-color:var(--ink)}
+.fm-focus>.row,.fm-hold>.row{margin-top:20px}
+.fm-verdict{margin-top:18px;padding:20px;border-radius:18px}.fm-verdict b{display:block;font-size:20px;margin-bottom:10px}.fm-verdict ul{margin:0 0 12px 20px}
+.fm-verdict.safe{background:color-mix(in srgb,var(--ok) 14%,var(--page))}.fm-verdict.careful{background:color-mix(in srgb,var(--marigold) 35%,var(--page))}
+.fm-verdict.danger{background:var(--red);color:#fff}.fm-verdict.danger .btn.ghost{background:#fff;color:#15171c}
+.fm-why{margin:6px 0 10px 22px;font-size:18px}.fm-why li{margin:4px 0}
+.fm-note{margin-top:18px;padding:18px 20px;border-radius:18px;background:var(--marigold);color:#15171c}.fm-note b{font-size:19px}.fm-note p{margin:4px 0 10px}
+.fm-yes{background:color-mix(in srgb,var(--ok) 16%,var(--page))}
+.fm-no{background:var(--red);color:#fff}.fm-no .fm-kicker{color:#fff}
+.fm-panel{order:-1}
+@media (max-width:860px){.fm-grid{grid-template-columns:minmax(0,1fr)}.fm-me{grid-row:auto}}
+.fm-focus>.row .btn.xl,.fm-hold .btn.xl{flex:1 1 140px;justify-content:center;white-space:nowrap;padding-inline:14px}

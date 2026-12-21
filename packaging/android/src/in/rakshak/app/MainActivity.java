@@ -210,6 +210,12 @@ public class MainActivity extends Activity {
             tts.speak(text, flush ? TextToSpeech.QUEUE_FLUSH : TextToSpeech.QUEUE_ADD, null, "rk" + System.nanoTime());
         }
         @JavascriptInterface public void stop() { if (ttsReady) tts.stop(); }
+        // Family Mandate: is a phone or VoIP call in progress? AudioManager.getMode needs no extra permission.
+        @JavascriptInterface public boolean inCall() {
+            android.media.AudioManager am = (android.media.AudioManager) getSystemService(AUDIO_SERVICE);
+            int m = am == null ? 0 : am.getMode();
+            return m == android.media.AudioManager.MODE_IN_CALL || m == android.media.AudioManager.MODE_IN_COMMUNICATION;
+        }
         @JavascriptInterface public boolean speaking() { return ttsReady && tts.isSpeaking(); }
         @JavascriptInterface public void startListening(String lang) {
             runOnUiThread(() -> {

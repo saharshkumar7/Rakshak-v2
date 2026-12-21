@@ -65,6 +65,7 @@
     <button class="nav-btn" data-go="call"><svg><use href="#i-phone"/></svg><span data-i="dCall">Call</span></button>
     <button class="nav-btn" data-go="scan"><svg><use href="#i-scan"/></svg><span data-i="nScan">Scan</span></button>
     <button class="nav-btn" data-go="check"><svg><use href="#i-msg"/></svg><span data-i="nCheck">Check</span></button>
+    <button class="nav-btn" data-go="family"><svg><use href="#i-lock"/></svg><span data-i="nFamily">Family</span></button>
     <button class="nav-btn" data-go="learn"><svg><use href="#i-book"/></svg><span data-i="nLearn">Learn</span></button>
     <button class="nav-btn" data-go="impact"><svg><use href="#i-globe"/></svg><span data-i="nImpact">Impact</span></button>
     <button class="nav-btn sos" data-go="sos"><svg><use href="#i-sos"/></svg><span data-i="nSos">SOS</span></button>
@@ -174,6 +175,11 @@
     </button>
   </div>
 
+  <div class="fm-band">
+    <div><b data-i="fmBandT">Family Mandate</b><p data-i="fmBandP">Big or unusual payments wait until someone you trust says yes on their own phone.</p></div>
+    <button class="btn light" data-go="family"><svg><use href="#i-lock"/></svg><span data-i="fmBandGo">Set it up</span></button>
+  </div>
+
   <div class="feed">
     <div class="feed-head">
       <h2 data-i="feedH">Scams in the news right now</h2>
@@ -204,6 +210,7 @@
     <div class="foot-top">
       <p class="foot-call"><span data-i="footQ">Lost money? Call now.</span><a href="tel:1930">1930</a></p>
       <ul class="foot-links">
+        <li><button class="tlink" data-go="family" data-i="fmFoot">Family Mandate</button></li>
         <li><button class="tlink" data-go="log" data-i="mLog">Family & history</button></li>
         <li><button class="tlink" data-go="impact" data-i="mImpact">Our SDG impact</button></li>
         <li><button class="tlink" id="installBtn" data-i="mInstall">Install the app</button></li>
@@ -472,6 +479,15 @@
     <div class="mine-row"><div><b class="mono" id="miChecks">0</b><span data-i="lsChecks">checks run</span></div><div><b class="mono" id="miBlocked">0</b><span data-i="lsBlocked">threats caught</span></div><div><b class="mono" id="miMoney">₹0</b><span data-i="lsMoney">money the scammers asked for</span></div></div>
   </div>
 </section>
+
+<!-- ================= FAMILY MANDATE ================= -->
+<section class="screen" id="s-family">
+  <div class="screen-head">
+    <h2><svg><use href="#i-lock"/></svg><span data-i="fmBandT">Family Mandate</span></h2>
+    <p data-i="fmSub">Risky payments wait for a calm second person. Every approval is signed on your family member's own phone, so a scammer cannot fake it.</p>
+  </div>
+  <div id="fm"></div>
+</section>
 </main>
 
 <!-- ================= MODAL ================= -->
@@ -518,7 +534,9 @@
 <script src="js/scam-samples.js?v=3.0.4"></script>
 <script src="js/i18n-rk.js?v=3.0.4"></script>
 <script src="js/learn-data.js?v=3.0.4"></script>
+<script src="js/mandate-core.js?v=3.1.0"></script>
 <script src="js/app.js?v=3.0.4"></script>
 <script src="js/features.js?v=3.0.4"></script>
+<script src="js/mandate.js?v=3.1.0"></script>
 </body>
 </html>

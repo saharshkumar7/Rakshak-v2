@@ -20,6 +20,20 @@
 
 Messages, links and photos are checked **on the device**. Live call listening uses the browser's or phone's speech service (the Windows app listens offline). No build step.
 
+## Family Mandate
+
+Risky payments wait for a calm second person. A grandparent pairs with a family member over
+WhatsApp; each phone makes its own signing key (Ed25519, or P-256), which never leaves it. Payments
+over a limit, first payments to someone new, look-alike payees, payments the QR check flags, or a
+payment someone on the phone is pushing are **held** until the family member approves on their own
+phone. Approvals are signed, bound to that exact payment, valid for 30 minutes and usable once, so a
+scammer cannot fake or reuse one. No server: the signed messages travel as WhatsApp links.
+
+- `js/mandate-core.js` (rules, keys, signed links; runs in Node for tests) and `js/mandate.js` (screens).
+- `node --test tests/mandate.test.cjs`
+- With the [Sutradhar](https://github.com/akshatinnovate-png/Sutradhar-BFSI) bank, the family's
+  answer also releases or cancels payments **the bank** holds, which covers payments made outside this app.
+
 ## Run
 `start.bat` (or `python -m http.server 8090`) → http://localhost:8090
 
